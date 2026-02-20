@@ -1,0 +1,21 @@
+# Library Management System Requirements
+# This application uses only Python standard library modules
+# No external packages are required
+
+# Python version requirement
+python>=3.6
+
+# Standard library modules used:
+# - tkinter (GUI framework)
+# - sqlite3 (database)
+# - datetime (date/time handling)
+# - tkinter.messagebox (dialog boxes)
+# - tkinter.ttk (themed widgets)
+# - tkinter.simpledialog (input dialogs)
+
+# Note: tkinter usually comes pre-installed with Python
+# If tkinter is not available, install it based on your OS:
+# Ubuntu/Debian: sudo apt-get install python3-tk
+# Fedora: sudo dnf install python3-tkinter
+# macOS: tkinter comes with Python from python.org
+# Windows: tkinter is included with Python installation
